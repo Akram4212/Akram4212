@@ -1,27 +1,12 @@
-# Hi, I'm Akram Mohamed
+# Akram Mohamed
 
-Electrical Engineering student at Purdue University focused on CPU architecture, RTL design, SoC verification, FPGA prototyping, and memory systems.
+Purdue Electrical Engineering graduate focused on SystemVerilog RTL design, computer architecture, and pre-silicon verification.
 
-## Technical Focus
-- CPU Architecture and Microarchitecture
-- SystemVerilog RTL Design
-- RISC-V CPU Design
-- Cache and Memory Systems
-- Pre-Silicon Verification
-- FPGA Prototyping
-- AXI / AHB Interfaces
-- DRAM Modeling with Ramulator2
-- C++ / DPI-C / Python Automation
+## Featured projects
 
-## Featured Projects
+1. [Multicore RISC-V CPU and Cache RTL](https://github.com/Akram4212/riscv-multicore-cpu-portfolio) — Five-stage pipeline, coherent caches, and LR/SC support. The multicore Vivado result was 77.68 MHz and 7,682 slice LUTs.
+2. [Ramulator2 DRAM Verification](https://github.com/Akram4212/axi-ramulator2-memory-subsystem) — Integrated a SystemVerilog testbench with the C++ timing model through DPI-C. The Questa smoke test exercised 128 requests with mixed reads and writes, backpressure, and up to 64 requests in flight.
+3. [AXI-Lite RISC-V SoC Verification](https://github.com/Akram4212/axi-lite-riscv-soc-verification) — Automated cocotb and Verilator regressions in GitHub Actions, including five firmware-driven workloads.
+4. [Staff Attendance and Reporting](https://akram4212.github.io/#attendance) — Built a Next.js and Supabase application for staff check-ins, scheduling, and PDF reporting, with automated tests.
 
-### Multicore RISC-V CPU Design and Performance Analysis
-Designed and evaluated single-cycle, pipelined, cached, and multicore RISC-V CPU architectures in SystemVerilog.  
-Key results: 77.68 MHz multicore frequency, 140.55 us execution time, and 1.19x multicore speedup at LAT=6.
-
-### AXI–Ramulator2 Memory Subsystem Integration
-Integrated a SystemVerilog AXI wrapper with the C++ Ramulator2 DRAM simulator using DPI-C.  
-Evaluated DDR4 and HBM3 configurations, burst transfers, backpressure, reorder buffering, and memory throughput.
-
-## Tools
-SystemVerilog, Verilog, C++, Python, Tcl, Linux, Git, Make/CMake, Vivado, QuestaSim/ModelSim, Synopsys VCS, Verilator
+[Portfolio](https://akram4212.github.io/) · [LinkedIn](https://linkedin.com/in/akram-r-mohamed)
